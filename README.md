@@ -2,7 +2,7 @@
 
 방문자가 myungjinki의 웹 프로젝트를 한곳에서 찾아볼 수 있는 GitHub Pages 개인 사이트다. React와 TypeScript로 만들고 `gh-pages` 브랜치로 배포하며, 주소는 <https://myungjinki.github.io/>다.
 
-지금 상태는 [docs/state.md](docs/state.md)에 있다. 할 일은 이 저장소의 GitHub Issues에 있다.
+지금 상태는 [docs/common/state.md](docs/common/state.md)에 있다. 할 일은 이 저장소의 GitHub Issues에 있다.
 
 ## 시작하기
 
