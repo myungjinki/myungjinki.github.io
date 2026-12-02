@@ -6,7 +6,7 @@
 
 ## 시작하기
 
-필요한 도구: Node.js와 npm. 배포하려면 이 저장소에 푸시할 권한이 있어야 한다.
+필요한 도구는 Node.js와 npm이다. 배포하려면 이 저장소에 푸시할 권한이 있어야 한다.
 
 1. 저장소를 받고 폴더로 이동한다.
 
@@ -42,8 +42,8 @@
    </a>
    ```
 
-2. `npm start`로 개발 서버를 띄워 <http://localhost:3000> 목록에 `3. My Project` 링크가 보이고 클릭 시 해당 주소로 이동하는지 확인한다.
-3. 배포한다. `build/`를 만들어 `gh-pages` 브랜치에 올리며, 몇 분 뒤 <https://myungjinki.github.io/>에 반영된다.
+2. `npm start`로 개발 서버를 띄워 <http://localhost:3000> 목록에 `3. My Project` 링크가 보이고, 클릭하면 그 주소로 이동하는지 확인한다.
+3. 배포한다. 이 명령은 `build/`를 만들어 `gh-pages` 브랜치에 올린다. 몇 분 뒤 <https://myungjinki.github.io/>에 반영된다.
 
    ```bash
    npm run deploy
@@ -64,10 +64,10 @@ npm run build
 | 환경 | Create React App(Webpack·Babel 포함) |
 | 언어 | TypeScript |
 | UI | React |
-| CSS | styled-components, Pico CSS(`public/index.html`에서 CDN으로 불러온다) |
+| CSS | styled-components, Pico CSS. Pico CSS는 `public/index.html`에서 CDN으로 불러온다. |
 | 라우터 | React Router |
 | 배포 | gh-pages |
 
 ## 문서
 
-- [작업 지침](AGENTS.md): 에이전트가 따르는 검증·커밋 규칙과 함정
+- [작업 지침](AGENTS.md): 에이전트가 따르는 검증 규칙, 커밋 규칙과 함정을 적었다.

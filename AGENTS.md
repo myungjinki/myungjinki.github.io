@@ -1,6 +1,6 @@
 # myungjinki.github.io
 
-모든 저장소의 공통 작업 기준은 '공통 규칙' 구역의 방법으로 읽고, ‘프로젝트 작업 기준’은 이 저장소에 적용한다.
+모든 저장소가 함께 쓰는 작업 기준은 '공통 규칙' 구역의 방법으로 읽는다. '프로젝트 작업 기준'은 이 저장소에만 적용한다.
 
 ## 공통 규칙
 
@@ -27,6 +27,6 @@
 ## 프로젝트 작업 기준
 
 - 목적과 사용 대상은 [README.md](README.md)를 따른다. 목표·범위·완료 기준은 아직 정하지 않았다([myungjinki.github.io#10](https://github.com/myungjinki/myungjinki.github.io/issues/10)).
-- 요청이 사이트의 목적이나 범위(블로그 추가, 프레임워크 교체 등)를 바꾸면 시작하기 전에 사용자에게 확인받고, 변경 이유와 새 완료 기준을 [myungjinki.github.io#10](https://github.com/myungjinki/myungjinki.github.io/issues/10)의 문서에 적는다.
+- 요청이 사이트의 목적이나 범위(블로그 추가, 프레임워크 교체 등)를 바꾸면 시작하기 전에 사용자에게 확인받는다. 그리고 변경 이유와 새 완료 기준을 [myungjinki.github.io#10](https://github.com/myungjinki/myungjinki.github.io/issues/10)의 문서에 적는다.
 - 구현 규칙: 화면은 `src/routes/`, 공용 컴포넌트는 `src/components/`에 두고, 스타일은 styled-components로 쓴다.
-- 스스로 정하는 일: 코드·문서 수정, 검증, 커밋. 사용자에게 확인받는 일: `npm run deploy`, 의존성 추가·업그레이드, 파일·폴더 삭제.
+- 스스로 정하는 일: 코드와 문서를 고치고, 검증하고, 커밋한다. 사용자에게 확인받는 일: `npm run deploy`를 실행하거나, 의존성을 더하거나 올리거나, 파일이나 폴더를 지운다.
