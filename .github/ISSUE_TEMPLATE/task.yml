@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        제목에는 짧은 제목만 적는다. 다음 `sync`가 아래 칸을 `tasks.py add`가 만드는 본문(`### 이유`·`### 끝 조건`·`### 단계`와 `순서:`·`대기:` 줄)과 `구분:`·`등급:`·`차례:`·`목표:` 라벨로 바꾼다. 그 전까지는 `차례:사용자` 라벨이라 AI가 잡지 않는다.
+        제목에는 짧은 제목만 적는다. 다음 `sync`가 아래 칸을 `tasks.py add`가 만드는 본문(`### 이유`·`### 끝 조건`·`### 단계`와 `순서:`·`대기:` 줄)과 `구분:`·`루프:`·`등급:`·`차례:`·`목표:` 라벨로 바꾼다. 그 전까지는 `차례:사용자` 라벨이라 AI가 잡지 않는다.
   - type: textarea
     id: why
     attributes:
@@ -17,7 +17,7 @@ body:
     id: done
     attributes:
       label: 끝 조건
-      description: 무엇이 되면 끝인지. 한 줄에 하나씩 적으면 sync가 줄마다 체크박스(`- [ ] `)로 바꾼다.
+      description: "무엇이 되면 끝인지. 한 줄에 하나씩 적으면 sync가 줄마다 체크박스(`- [ ] `)로 바꾼다. `머지됐다` 줄만 빼고 줄 끝에 ` — 확인: <명령이나 파일>`을 붙인다. 주인만 확인할 줄은 그 대신 `(주인 확인)`으로 끝낸다."
     validations:
       required: true
   - type: textarea
@@ -27,11 +27,18 @@ body:
       description: "한 줄에 단계 하나를 `<단계> · <맡는 등급>`으로 적는다. sync가 체크박스와 번호를 붙이고, 등급을 빼면 아래 등급을 붙인다."
     validations:
       required: true
-  - type: input
+  - type: dropdown
     id: kind
     attributes:
       label: 구분
-      description: "할 일의 구분. `구분:<값>` 라벨이 된다(예: 문서, 스크립트)"
+      description: "무슨 일인지 고른다. `구분:<값>` 라벨이 되고, 그 구분의 기본 `루프:` 라벨도 붙는다."
+      options:
+        - 고치기
+        - 만들기
+        - 문서
+        - 조사
+        - 운영
+        - 결정
     validations:
       required: true
   - type: dropdown
@@ -48,7 +55,7 @@ body:
     id: turn
     attributes:
       label: 차례
-      description: AI가 바로 할 일이면 AI, 사용자 결정을 기다리면 사용자, 조건을 기다리면 대기
+      description: AI가 바로 할 일이면 AI, 사용자 결정을 기다리면 사용자, 조건을 기다리면 대기. 구분이 결정이면 사용자를 고른다.
       options:
         - AI
         - 사용자
@@ -70,10 +77,9 @@ body:
     id: goal
     attributes:
       label: 목표
-      description: "회사 목표의 번호. G0과 G1은 혼자만 고르고 G2–G8은 여럿 고를 수 있다. 부모 이슈의 목표를 물려받거나 모르면 비워 둔다."
+      description: "회사 목표의 번호. G0과 G1은 혼자만 고르고 G2–G9은 여럿 고를 수 있다. 부모 이슈의 목표를 물려받으면 비워 두고, 모르면 G0을 고른다."
       multiple: true
       options:
-        - 미정
         - G0
         - G1
         - G2
@@ -83,3 +89,4 @@ body:
         - G6
         - G7
         - G8
+        - G9
