@@ -12,7 +12,7 @@ import re
 import sys
 
 # install_tasks.py와 세션 시작 훅이 읽는 이 실행 파일의 판
-TASKS_SCRIPT_VERSION = 8
+TASKS_SCRIPT_VERSION = 9
 
 
 def _read(path):
@@ -79,6 +79,9 @@ def _body():
 
 
 _path = _body()
+# 옮긴 기기에서 GITHUB_REPOS 없이 도는 옛 판(훅, 예약, runner)도 새 폴더를 보게 한다.
+if not os.environ.get("GITHUB_REPOS") and (Path.home() / "Repositories").is_dir():
+    os.environ["GITHUB_REPOS"] = str(Path.home() / "Repositories")
 __file__ = str(_path)
 # 본체를 이 모듈 안에서 실행해, 명령으로 실행할 때와 import할 때(ship, 테스트) 모두 사본이 있던 때와 같게 동작한다.
 exec(compile(_path.read_bytes(), __file__, "exec", dont_inherit=True), globals())
