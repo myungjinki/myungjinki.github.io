@@ -6,7 +6,7 @@ myungjinki의 웹 프로젝트를 한곳에서 찾아볼 수 있는 GitHub Pages
 
 ## 시작하기
 
-필요한 도구는 Node.js와 npm입니다. 배포하려면 이 저장소에 푸시할 권한도 있어야 해요.
+필요한 도구는 Node.js 18 이상과 npm입니다. 배포하려면 이 저장소에 푸시할 권한도 있어야 해요.
 
 1. 저장소를 받고 폴더로 이동합니다.
 
@@ -64,11 +64,13 @@ npm run build
 | 환경 | Create React App(Webpack·Babel 포함) |
 | 언어 | TypeScript |
 | UI | React |
-| CSS | styled-components, Pico CSS. Pico CSS는 `public/index.html`에서 CDN으로 불러옵니다. |
+| CSS | styled-components, Pico CSS |
 | 라우터 | React Router |
 | 배포 | gh-pages |
+
+- CSS: Pico CSS는 `public/index.html`에서 CDN으로 불러옵니다.
 
 ## 문서
 
 - [문서 목록](docs/README.md): `docs/`에 있는 문서를 모아 두었어요.
-- [작업 지침](AGENTS.md): 에이전트가 따르는 검증 규칙과 함정, 스스로 정하는 일과 확인받는 일을 적었습니다.
+- [작업 지침](AGENTS.md): 에이전트가 따르는 검증 규칙과 구현 규칙, 스스로 정하는 일과 확인받는 일을 적었습니다.
