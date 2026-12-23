@@ -29,8 +29,8 @@
 ## 프로젝트 작업 기준
 
 - 목표·범위·완료 기준은 아직 정하지 않았다([myungjinki.github.io#10](https://github.com/myungjinki/myungjinki.github.io/issues/10)).
-- 요청이 사이트의 목적이나 범위(블로그 추가, 프레임워크 교체 등)를 바꾸면 시작하기 전에 사용자에게 확인받는다.
-  - 확인받은 뒤 변경 이유와 새 완료 기준을 [myungjinki.github.io#10](https://github.com/myungjinki/myungjinki.github.io/issues/10)의 문서에 적는다.
+- 요청이 사이트의 목적이나 범위(프레임워크 교체 등)를 바꾸면 시작하기 전에 사용자에게 확인받는다.
+  - 확인받은 뒤 변경 이유와 새 완료 기준을 `docs/common/plan.md`([myungjinki.github.io#10](https://github.com/myungjinki/myungjinki.github.io/issues/10))에 적는다.
 - 화면은 `src/routes/`에, 공용 컴포넌트는 `src/components/`에 둔다.
 - 스타일은 styled-components로 쓴다.
 - 스스로 정하는 일: 코드와 문서를 고치고, 검증하고, 커밋한다.
