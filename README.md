@@ -1,6 +1,6 @@
 # myungjinki.github.io
 
-myungjinki의 웹 프로젝트를 한곳에서 찾아볼 수 있는 GitHub Pages 개인 사이트입니다. React와 TypeScript로 만들었고, `gh-pages` 브랜치로 배포합니다. 주소는 <https://myungjinki.github.io/>입니다.
+myungjinki의 웹 프로젝트를 한곳에서 찾아볼 수 있는 GitHub Pages 개인 사이트입니다. React와 TypeScript로 만들었고, `gh-pages` 브랜치로 배포합니다. 주소는 <https://myungjinki.com/>입니다.
 
 지금 상태는 [docs/common/state.md](docs/common/state.md)에 있습니다. 할 일은 이 저장소의 GitHub Issues에 있어요.
 
@@ -37,13 +37,13 @@ myungjinki의 웹 프로젝트를 한곳에서 찾아볼 수 있는 GitHub Pages
 1. [src/routes/Home.tsx](src/routes/Home.tsx)의 `Project` 안에 새 프로젝트 링크를 더합니다.
 
    ```tsx
-   <a href="https://myungjinki.github.io/my-project/">
+   <a href="https://myungjinki.com/my-project/">
      3. My Project
    </a>
    ```
 
 2. `npm start`로 개발 서버를 띄웁니다. <http://localhost:3000> 목록에 `3. My Project` 링크가 보이고, 클릭하면 그 주소로 이동하는지 확인하세요.
-3. 배포합니다. 이 명령은 `build/`를 만들어 `gh-pages` 브랜치에 올립니다. 몇 분 뒤 <https://myungjinki.github.io/>에 반영돼요.
+3. 배포합니다. 이 명령은 `build/`를 만들어 `gh-pages` 브랜치에 올립니다. 몇 분 뒤 <https://myungjinki.com/>에 반영돼요.
 
    ```bash
    npm run deploy
