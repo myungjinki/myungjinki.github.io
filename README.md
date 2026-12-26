@@ -49,6 +49,8 @@ myungjinki의 웹 프로젝트를 한곳에서 찾아볼 수 있는 GitHub Pages
    npm run deploy
    ```
 
+   `npm run deploy`는 바뀐 파일이 없으면 `Published`라고만 쓰고 아무것도 올리지 않습니다. 실제로 올라갔는지는 GitHub에서 `gh-pages` 브랜치에 새 커밋이 생겼는지 보고 확인하세요.
+
 ## 확인 방법
 
 아래 명령이 오류 없이 끝나고 `build/index.html`이 생기면 통과입니다. 에이전트가 따르는 검증 절차는 [AGENTS.md](AGENTS.md#검증)에 있어요.
