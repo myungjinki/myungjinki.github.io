@@ -71,6 +71,7 @@ npm run build
 | 배포 | gh-pages |
 
 - CSS: Pico CSS는 `public/index.html`에서 CDN으로 불러옵니다.
+- 방문 수: Cloudflare Web Analytics로 셉니다. 코드는 `public/index.html`의 닫는 `body` 태그 바로 앞에 있습니다.
 
 ## 문서
 
